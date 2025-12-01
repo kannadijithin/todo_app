@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 
 import 'colors/colortheme.dart';
-import 'imagepic.dart';
+import 'Image/imagepic.dart';
 import 'main.dart';
 
 class DashboardScreenPage extends StatefulWidget {

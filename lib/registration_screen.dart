@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:todo_app/colors/colortheme.dart';
 
-import 'imagepic.dart';
+import 'Image/imagepic.dart';
 import 'main.dart';
 
 class RegistrationScreenPage extends StatefulWidget {

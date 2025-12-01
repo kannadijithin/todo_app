@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 import 'colors/colortheme.dart';
-import 'imagepic.dart';
+import 'Image/imagepic.dart';
 import 'main.dart';
 
 class LoginScreenPage extends StatefulWidget {
